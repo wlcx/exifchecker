@@ -1,0 +1,11 @@
+name: "Exif GPS Checker"
+description: "Check a directory recursively for image files with GPS metadata"
+author: wlcx
+inputs:
+  directory:
+    required: true
+runs:
+  using: docker
+  image: Dockerfile
+  args:
+    - ${{ inputs.directory}}

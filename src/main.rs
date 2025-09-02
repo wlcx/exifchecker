@@ -64,6 +64,7 @@ struct Args {
 
 fn main() -> StdRes {
     env_logger::init();
+    log::info!("Checking paths for EXIF GPS metadata...");
     let args = Args::parse();
 
     match args.command {
